@@ -105,3 +105,10 @@ app.post("/api/chat", async (req, res) => {
 app.listen(PORT, () => {
   console.log(`SchemeSnap API http://localhost:${PORT}`);
 });
+app.get("/", (req, res) => {
+  res.send("Backend is running 🚀");
+});
+
+app.get("/api", (req, res) => {
+  res.json({ message: "API is working 🚀" });
+});
